@@ -1,0 +1,99 @@
+.right1{
+    position: relative;
+    right: 40px;
+
+}
+.right1 h2{
+    color: darkred;
+      text-decoration: underline darkred;
+
+    /* text-decoration: solid darkred; */
+}
+.top{
+ display: flex;
+     align-items: center; 
+     justify-content: space-between;  
+}
+.bottom{
+    background-color: darkred;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: aliceblue;
+    font-weight: 100;
+    font-size: x-large;
+
+}
+.section2{
+    display: flex;
+}
+.imaegs2{
+    position: relative;
+    left:3px;
+}
+.second{
+    margin: 60px;
+}
+button{
+    background-color: darkred;
+    color: white;
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+.two2{
+    background-color: grey;
+    width: 200px;
+    height:43px;
+}
+.two2 b{
+  position: relative;
+  bottom: 60px;
+  right: -5px;
+}
+.two3{
+  position: relative;
+  bottom: 80px;
+  left:100px
+
+}
+.three{
+    margin-top: 10px;
+}
+.last1{
+    position: relative;
+    left:30px;
+    top:70px;
+}
+.footer{
+    display: flex;
+}
+.othertwomain{
+    display: flex;
+}
+.last{
+    position: relative;
+    left: 50px;
+    top:20px;
+}
+button{
+   background-color: darkred;
+   color: white;
+   border:0px solid darkred;
+   position: relative;
+   bottom:9px;
+   left:30px;
+}
+.twoimages{
+ display: flex;
+ align-items: column;
+}
+.left{
+    position: relative;
+    left:2px;
+}
+hr{
+    position: relative;
+    left:40px;
+}
+
